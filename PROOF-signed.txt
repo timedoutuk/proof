@@ -1,6 +1,29 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
+HOW TO VERIFY THIS FILE:
+
+1. Download it: `curl -o nexy_proof.txt https://codeberg.org/timedout/proof/raw/branch/dev/PROOF-signed.txt`
+2. Acquire my PGP key: `pgp --locate-keys me@nexy7574.co.uk`
+3. Verify the downloaded file: `gpg --verify nexy_proof.txt`
+
+If the signature verified successfully, you should see something like:
+
+  ~$ gpg --verify nexy_proof.txt
+  gpg: Signature made Sat 26 Dec 2026 22:09:05 GMT
+  gpg:                using RSA key 178E7758DAEED8D64F6E17870FA334385D0B689F
+  gpg:                issuer "gpg@i-am.nexus"
+  gpg: Good signature from "Nexus Nicholson <me@nexy7574.co.uk>"
+
+Note that the "signature made" timestamp should align with the date printed at the bottom
+of this document.
+MAKE SURE THE SIGNING KEY IS IN-DATE! I renew my key every 12 months, see the footer.
+If it says "BAD signature", the file has been tampered with.
+
+
+- ---------------------------------------------------------------------------------------------------
+
+
 This PGP signed document proves the following (unless - see footer):
 
 1. This document is authentic and to be trusted
@@ -18,7 +41,8 @@ This PGP signed document proves the following (unless - see footer):
   k. c10y.cc - next renewal due 2028-05-07             [!AFTER THIS PROOF EXPIRES!]
 3. I own the following domains that I do not *plan* to renew:
   a. timedout.fyi - expires 2027-02-08
-4. I have historically owned, and no longer control (could not find a concrete date for expiration for historical entries):
+4. I have historically owned, and no longer control (could not find a concrete date for expiration
+   for historical entries):
   a. yourapps.cyou - expired (approximately) 2023-08-18
   b. dragdev.xyz - expired (approximately) 2023-12-09
   c. howmuchdoesthesims4cost.lol - expired (approximately) 2024-08-31
@@ -30,11 +54,14 @@ This PGP signed document proves the following (unless - see footer):
   i. is-piss.ing - expired 2025-10-18
   j. i-am-yapp.ing - expired 2026-02-18
   k. nexy7574.link - expired 2026-12-19
-5. I own and control the private key for the OpenSSH RSA key attached below[1], and use it for the purposes of authentication.
+5. I own and control the private key for the OpenSSH RSA key attached below[1], and use it for the 
+   purposes of authentication.
   a. This key is no longer used for signing as of 2026-08-09.
-6. I own and control the private key for the OpenSSH ED25519 key attached below[2], and use it for the purposes of authentication.
+6. I own and control the private key for the OpenSSH ED25519 key attached below[2], and use it for
+   the purposes of authentication.
   a. This key is no longer used for signing as of 2026-08-09.
-7. I own and control the trusted sessions of the following Matrix accounts, and have hardware level access to their data (hosted by my own metal):
+7. I own and control the trusted sessions of the following Matrix accounts, and have
+   hardware level access to their data (hosted by my own metal):
   a. @nex:nexy7574.co.uk
   b. @nex:continuwuity.rocks
   c. @nex:demo.thefifthfleet.net
@@ -43,7 +70,8 @@ This PGP signed document proves the following (unless - see footer):
   f. @nex:tuwunel.nexy7574.co.uk
   g. @nex:starstruck.systems
   h. @nex:nexy.dog
-8. I own and control the trusted sessions of the following Matrix accounts (hosted by third parties):
+8. I own and control the trusted sessions of the following Matrix accounts
+   (hosted by third parties):
   a. @timedout:matrix.org
   b. @nexy7574:beeper.com
   c. @timedout:fedora.im
@@ -55,10 +83,19 @@ This PGP signed document proves the following (unless - see footer):
 9. I operate and am responsible for the security of the following automated Matrix accounts:
   a. @moderator:nexy7574.co.uk
   b. @sensebot:starstruck.systems
-10. I own and control the following git accounts: codeberg.org/timedout, git.gay/nex, git.nexy7574.co.uk/nex, github.com/timedoutuk, forgejo.ellis.link/nex.
+10. I own and control the following git accounts: 
+  1. codeberg.org/timedout
+  2. git.gay/nex
+  3. git.nexy7574.co.uk/nex
+  4. github.com/timedoutuk
+  5. forgejo.ellis.link/nex
+
   a. I sign my git commits and tags with the associated PGP key.
-     Unsigned commits and tags should be treated with caution (ask me to verify via a secure platform), commits with mismatched signatures should be treated with suspicion.
-  b. My Codeberg username changed from `nexy7574` to `timedout` on 2025-06-06 22:24 UTC. See: https://codeberg.org/Codeberg-e.V./requests/issues/812#issuecomment-5026491
+     Unsigned commits and tags should be treated with caution
+     (ask me to verify via a secure platform), commits with mismatched signatures should be treated
+     with suspicion.
+  b. My Codeberg username changed from `nexy7574` to `timedout` on 2025-06-06 22:24 UTC. See: 
+     https://codeberg.org/Codeberg-e.V./requests/issues/812#issuecomment-5026491
   c. My GitHub username changed from `nexy7574` to `timedoutuk` on 2026-04-28 19:00 UTC.
 11. I own and control all of the email addresses under nexy7574.co.uk and i-am.nexus.
 12. I own and control the bluesky (bsky.app) account: @timedout.uk (formerly @nexy7574.co.uk)
@@ -72,11 +109,13 @@ This PGP signed document proves the following (unless - see footer):
 
 - ---------------
 
-You should NEVER trust an account claiming to be me, unless either this SIGNED AND IN-DATE document lists the account, or a document of appropriate authority can be
-produced with a valid PGP or SSH signature. When in doubt, rely on this list.
+You should NEVER trust an account claiming to be me, unless either this SIGNED AND IN-DATE document
+lists the account, or a document of appropriate authority can be produced with a
+valid PGP signature (such signed messages must be dated and expire 30 minutes after their
+signature time). When in doubt, rely on this list.
 
 This document was created:      2025-01-18 00:28:03
-This document was last updated: 2026-12-26 22:09:05
+This document was last updated: 2026-12-26 22:28:28
 This document is valid until:   2027-06-13 (when the associated PGP key expires)
 
 This document may be updated sooner if changes are relevant.
@@ -95,26 +134,26 @@ Please update my PGP via WKD annually. Do not trust third party keyservers like 
 You can find a history of this document here:
 
 * https://git.nexy7574.co.uk/nex/proof/commits/branch/dev/PROOF-signed.txt (SOURCE)
-* https://codeberg.org/nexy7574/proof/commits/branch/dev/PROOF-signed.txt
+* https://codeberg.org/timedout/proof/commits/branch/dev/PROOF-signed.txt
 * https://git.gay/nex/proof/commits/branch/dev/PROOF-signed.txt
-* https://github.com/nexy7574/proof/commits/dev/PROOF-signed.txt
+* https://github.com/timedoutuk/proof/commits/dev/PROOF-signed.txt
 
 ~nex (it/she)
 
 -----BEGIN PGP SIGNATURE-----
 
-iQJDBAEBCgAtFiEEF453WNru2NZPbheHD6M0OF0LaJ8FAmswOwEPHGdwZ0BpLWFt
-Lm5leHVzAAoJEA+jNDhdC2if/W4P/0EaltlGvN7+YKF420KOt86DNMzTzASw8WSN
-5wGkow8Rc6nKAwA5wPCyCGHIONNK1pedWPRv2rqeQCcRCs7y1L45u1RMcOXMR5Je
-vl3SUmxhHBfiArJNZaPAjhGRq30D5sNSwqmgyhECW//7iFt6PZ5uG8gtMawos9+c
-d5R2R+sRmCqSxuRJGtFyHsNPrzJbwablAhYmZD4EhCJVXaH0OLF/B9ESBB9H3Zha
-1MiN6ryKv05G0UP17i+rL8KI6sWHl2P2yq+5FiVZ8aEgTdceRWLKe953qoiIozwr
-QbYH1fbbN1p6UoIawSdwt+anu96JLXOrqsaEIr5NtTCZZ84VdYbAMp9JNSSowdu+
-SvlCr0rAzEXfyJbHqTicWGGA7lcRbjgYMiYM7qGWnE0ZvRdbIBq6c5DuEVYpYglg
-z0NaRjKLJENTE1YpgkVQVI7nlT20XNv/QKzto3n6WIkP9/3RS+NMAcKEG2EVIV/G
-Ca6IiiOwWUQevTlBAGeRoDEQVIWvbOFVkW0EruIZ9Cw3yLZhPOMrenjjtMwW870H
-0QEBzokWyx7EhA1oCo087BGB/OoqYMUTuh8fhLL3AcdZnkddCdKJm0WLK2+sScfB
-mfOKymZAuJrZVshmn+6P9b33nQgN6gK6AFq1Jkh5auEzrq4NXVOJNDvEj6u/cGM8
-JPafYz5a
-=VqM1
+iQJDBAEBCgAtFiEEF453WNru2NZPbheHD6M0OF0LaJ8FAmswP4wPHGdwZ0BpLWFt
+Lm5leHVzAAoJEA+jNDhdC2ifmUEQAKRq2JGkVvX3xxaA4SCU/AXO0CoUQAQ3J235
+eWPrxUEbTjY49iVPkin5gfhApT8f9sCgtvDfq7mFlgUsS+pXEgeynXl50EHHZNYV
+sfTXZs235QJsY5kgplFNgC+4EIl3Xsk7A4+UX4v9EwuGEgOZPgg1+3ugQNCulNEh
+UNbmdDYXjvZ9dAl/oLnjUzPPVlFQe4nsm9MSjq16mzM8Z6/K/LKnyeB0+XmRgINZ
+xO0Zm/W6KwNL/SlrN6qcdZy39ZFwqqgln3TMd0EYU/anhxJ1XFYHth56aDRQI6jd
+WE/S2KDzjdwts6YijTeM1LZ+tx+V1qnWJi+EUxXaIh7UV8L+5eiMvCwhYGa0wHay
+KYPE5N7lqwIZ7jrG+iBHANk3UEou+p7X7k2MIrSsOzgQ8YrvAnXegYUqerTzIHFH
+MnQ0POZ72Py6F6C0dXc3NECNritjg3munCvxiKx6Uz+xoDeInt7HnHoJ+GSHkqai
+mx1A4M9G1tJkezzPFufPq7zyqvTuRNJErfjA3QNLa1Sa3mnU85ZW+XR8yGnz0qEt
+6fIYc7RZTTFPgYwUXgV2+M3AqpJUsySwLTEbzp5tZYv/oy3rjjSKUDHr6EXpBMxw
+NheTHRkL3HPcQh27aGCjmEqyLyxx8uWKr6GL5CZQTmdaee3E1BnxjcZVJaBm973b
+3YGPL99a
+=uYpl
 -----END PGP SIGNATURE-----
