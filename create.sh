@@ -9,7 +9,7 @@ FORMATTED=$(sed "s/\$date/$NOW/" $TEMPLATE_FILE)
 mv $PROOF_FILE $PROOF_FILE.old 2>/dev/null || true
 gpg -u me@nexy7574.co.uk --clearsign --output $PROOF_FILE <(echo "$FORMATTED")
 cp $PROOF_FILE index.txt
-git add index.txt $PROOF_FILE
+git add index.txt $PROOF_FILE $TEMPLATE_FILE
 git commit -S -m "Update proof: $NOW"
 git branch -f pages dev
 

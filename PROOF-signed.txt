@@ -76,7 +76,7 @@ You should NEVER trust an account claiming to be me, unless either this SIGNED A
 produced with a valid PGP or SSH signature. When in doubt, rely on this list.
 
 This document was created:      2025-01-18 00:28:03
-This document was last updated: 2026-12-26 22:07:26
+This document was last updated: 2026-12-26 22:09:05
 This document is valid until:   2027-06-13 (when the associated PGP key expires)
 
 This document may be updated sooner if changes are relevant.
@@ -103,18 +103,18 @@ You can find a history of this document here:
 
 -----BEGIN PGP SIGNATURE-----
 
-iQJDBAEBCgAtFiEEF453WNru2NZPbheHD6M0OF0LaJ8FAmswOp4PHGdwZ0BpLWFt
-Lm5leHVzAAoJEA+jNDhdC2if4kQP+QFDi/cSHX+OMlkE0UuBkb4Y0otZDVKCv7U0
-uLR8VxCjPj44/9anoG48g9YxR5jBkLV7o5gxkaWOJPIcVyQcHUNUFOR32Zmib/4M
-ILTMz5BePxzEjMMjqoV1iubwZOrNx0D+xcYiQDNGF2Uw+qvuOXgdT4j21XzB4I1p
-TVuHqR0+vjgjnrg3s60kKCIo9uOqoYHGoYL5+3C5qTgCNoK4zAeMuxZjvC6eaoLg
-UxaX47oLVKD5Yt7xa97odpOvyvB5O8oUhPgduTdRqQi/jKR0zmA1we4ki5B1ZQoK
-ufe+XMJYFXiL+qLwWX9J7Hpaf8n1PU+LX7q6E3kHCucS8UAic7wmZLijU9qxG9RC
-WQxG9aKSaEjpWJVm7nlAyLboKufeM55uZItgHO+vtRKmP+Fjf76ZbWFdeUUbOlwa
-RR+XuGWiFJ7Tagv8jJeMTxXh2KmCslM/U7NLeWSEIF3jbEJ9vklQedvxq9Xw5RY3
-7ZokxnwKfSt6tCnsRFURIbBIT21bFTPtFrbaGJgvfxCvx6Rvow2DPumPnLd2w13a
-b6Ws6bqdyQ+tCS4mAPIFNbsd44ze9HiB/RV7m7pm52MrqBHlclQhvgqve1nly+Jf
-+w+bleCrVb4Nemj4PS96cmbfSph6fmvPXwy4t0PZXCjHZHoZiCbNELfMTVwgznPU
-ImmjHAHV
-=da4W
+iQJDBAEBCgAtFiEEF453WNru2NZPbheHD6M0OF0LaJ8FAmswOwEPHGdwZ0BpLWFt
+Lm5leHVzAAoJEA+jNDhdC2if/W4P/0EaltlGvN7+YKF420KOt86DNMzTzASw8WSN
+5wGkow8Rc6nKAwA5wPCyCGHIONNK1pedWPRv2rqeQCcRCs7y1L45u1RMcOXMR5Je
+vl3SUmxhHBfiArJNZaPAjhGRq30D5sNSwqmgyhECW//7iFt6PZ5uG8gtMawos9+c
+d5R2R+sRmCqSxuRJGtFyHsNPrzJbwablAhYmZD4EhCJVXaH0OLF/B9ESBB9H3Zha
+1MiN6ryKv05G0UP17i+rL8KI6sWHl2P2yq+5FiVZ8aEgTdceRWLKe953qoiIozwr
+QbYH1fbbN1p6UoIawSdwt+anu96JLXOrqsaEIr5NtTCZZ84VdYbAMp9JNSSowdu+
+SvlCr0rAzEXfyJbHqTicWGGA7lcRbjgYMiYM7qGWnE0ZvRdbIBq6c5DuEVYpYglg
+z0NaRjKLJENTE1YpgkVQVI7nlT20XNv/QKzto3n6WIkP9/3RS+NMAcKEG2EVIV/G
+Ca6IiiOwWUQevTlBAGeRoDEQVIWvbOFVkW0EruIZ9Cw3yLZhPOMrenjjtMwW870H
+0QEBzokWyx7EhA1oCo087BGB/OoqYMUTuh8fhLL3AcdZnkddCdKJm0WLK2+sScfB
+mfOKymZAuJrZVshmn+6P9b33nQgN6gK6AFq1Jkh5auEzrq4NXVOJNDvEj6u/cGM8
+JPafYz5a
+=VqM1
 -----END PGP SIGNATURE-----
