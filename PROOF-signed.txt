@@ -4,7 +4,7 @@ Hash: SHA512
 HOW TO VERIFY THIS FILE:
 
 1. Download it: `curl -o nexy_proof.txt https://codeberg.org/timedout/proof/raw/branch/dev/PROOF-signed.txt`
-2. Acquire my PGP key: `pgp --locate-keys me@nexy7574.co.uk`
+2. Acquire my PGP key: `gpg --locate-keys me@nexy7574.co.uk`
 3. Verify the downloaded file: `gpg --verify nexy_proof.txt`
 
 If the signature verified successfully, you should see something like:
@@ -115,7 +115,7 @@ valid PGP signature (such signed messages must be dated and expire 30 minutes af
 signature time). When in doubt, rely on this list.
 
 This document was created:      2025-01-18 00:28:03
-This document was last updated: 2026-12-26 22:28:28
+This document was last updated: 2026-12-26 22:30:06
 This document is valid until:   2027-06-13 (when the associated PGP key expires)
 
 This document may be updated sooner if changes are relevant.
@@ -142,18 +142,18 @@ You can find a history of this document here:
 
 -----BEGIN PGP SIGNATURE-----
 
-iQJDBAEBCgAtFiEEF453WNru2NZPbheHD6M0OF0LaJ8FAmswP4wPHGdwZ0BpLWFt
-Lm5leHVzAAoJEA+jNDhdC2ifmUEQAKRq2JGkVvX3xxaA4SCU/AXO0CoUQAQ3J235
-eWPrxUEbTjY49iVPkin5gfhApT8f9sCgtvDfq7mFlgUsS+pXEgeynXl50EHHZNYV
-sfTXZs235QJsY5kgplFNgC+4EIl3Xsk7A4+UX4v9EwuGEgOZPgg1+3ugQNCulNEh
-UNbmdDYXjvZ9dAl/oLnjUzPPVlFQe4nsm9MSjq16mzM8Z6/K/LKnyeB0+XmRgINZ
-xO0Zm/W6KwNL/SlrN6qcdZy39ZFwqqgln3TMd0EYU/anhxJ1XFYHth56aDRQI6jd
-WE/S2KDzjdwts6YijTeM1LZ+tx+V1qnWJi+EUxXaIh7UV8L+5eiMvCwhYGa0wHay
-KYPE5N7lqwIZ7jrG+iBHANk3UEou+p7X7k2MIrSsOzgQ8YrvAnXegYUqerTzIHFH
-MnQ0POZ72Py6F6C0dXc3NECNritjg3munCvxiKx6Uz+xoDeInt7HnHoJ+GSHkqai
-mx1A4M9G1tJkezzPFufPq7zyqvTuRNJErfjA3QNLa1Sa3mnU85ZW+XR8yGnz0qEt
-6fIYc7RZTTFPgYwUXgV2+M3AqpJUsySwLTEbzp5tZYv/oy3rjjSKUDHr6EXpBMxw
-NheTHRkL3HPcQh27aGCjmEqyLyxx8uWKr6GL5CZQTmdaee3E1BnxjcZVJaBm973b
-3YGPL99a
-=uYpl
+iQJDBAEBCgAtFiEEF453WNru2NZPbheHD6M0OF0LaJ8FAmswP+4PHGdwZ0BpLWFt
+Lm5leHVzAAoJEA+jNDhdC2ifFQUP/ixeXViOaBp0wp46O8tHE+AZEhD0Yi+fXiqv
+Li1W/ShrIKFl0JfqIX8HEeqZejDz46dftDYcgU13F2WTSAL3SBa1NUna2xlIRsuU
+XUEv0qHxlGkI/q2zDqmZYoLyVHOHbOzapLpMPTp20hUwmirJLfqixd7TbCtNtZHe
+JRXP5Pov/SJAlNSaDc6IWejaBAtwnsATzQrNc8bWa9FOkyjZA7JfC1zg6Ui2Zd6a
+cDmzLQD4/dYGcqAfcHpb+TcMTx0Dq1oxnIqi4Rmvg+8FA1wItQdQ+Vm9NnZPL/QO
+KqZAbQD1LXNIzNrc0XeE8CsS+BeXRBahq1VpIcpEyfRF6F7Ji6HIs1FB41JxH9Ry
+hcsSOpPo1M0paK3oGTKlgWi+so7Y63besQ4dqvDNeoMFgVz7spwngN54t5PY13Qi
+RrXve0EWsFdneSuGld0rIsjIqNi/dqBqZ+VGIn7k9HL579shTmv9+lND51NYh5aj
+WO74YnQjwLCK9f7W7VtDUWGY8M6+kd60jQO8U1cn+XWRL+ewxy0+XoZFU3gfqghO
+1kZxf+rYt3f2v0ntxWJ9Hxo+S+rgVn+K3dQ/8StrbJrqUNx5cup5t9HE7y6/Jn2P
+2fc74yzo/Uz6VswbTgpH4U65Xno8D7sD01QkKkB0/3u77r6LXGUJ3TqdCk7PZXqN
+zS+uddCU
+=L6G4
 -----END PGP SIGNATURE-----

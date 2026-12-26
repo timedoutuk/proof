@@ -1,7 +1,7 @@
 HOW TO VERIFY THIS FILE:
 
 1. Download it: `curl -o nexy_proof.txt https://codeberg.org/timedout/proof/raw/branch/dev/PROOF-signed.txt`
-2. Acquire my PGP key: `pgp --locate-keys me@nexy7574.co.uk`
+2. Acquire my PGP key: `gpg --locate-keys me@nexy7574.co.uk`
 3. Verify the downloaded file: `gpg --verify nexy_proof.txt`
 
 If the signature verified successfully, you should see something like:
